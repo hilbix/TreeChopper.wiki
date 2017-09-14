@@ -4,6 +4,8 @@ You will not find anything new here, probably.
 
 This is only to track upstream, such that I can see, what changed according to what I use here at my side.
 
+Note that this clone will be abandoned as soon as I no more need it.
+
 
 # Whis is this behind upstream?
 
