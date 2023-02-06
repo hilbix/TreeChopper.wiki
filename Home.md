@@ -1,3 +1,7 @@
+> **This here is no more needed**
+>
+> Minecraft allows datapack extensions which allow to archive the same thing without modifying the binary
+
 # Why this clone?
 
 You will not find anything new here, probably.
